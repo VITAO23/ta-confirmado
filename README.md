@@ -43,3 +43,22 @@ Victor Hugo Nunes Oliveira
 ## Código-fonte
 
 O código-fonte é privado por se tratar de um produto proprietário.
+
+
+## Demonstração do sistema
+
+### Página inicial
+
+![Página inicial](110400.png).
+
+### Painel administrativo
+
+![Painel administrativo](110811.png)
+
+### Gerenciamento de eventos
+
+![Gerenciamento de eventos](110844.png)
+
+### Confirmação de presença
+
+![Confirmação de presença](110914.png)
